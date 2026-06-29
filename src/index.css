@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "PixelSprout";
+  src: url("/pixelFont-7-8x14-sproutLands.ttf") format("truetype");
+  font-display: swap;
+}
+
+body {
+  margin: 0;
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "skills": {
+    "design-game": {
+      "source": "opusgamelabs/game-creator",
+      "sourceType": "github",
+      "skillPath": "skills/design-game/SKILL.md",
+      "computedHash": "81269ceaa9f5797ad4d8510d81090845be8ce703ae7e192472a7e3cd419e7cd2"
+    },
+    "game-developer": {
+      "source": "jeffallan/claude-skills",
+      "sourceType": "github",
+      "skillPath": "skills/game-developer/SKILL.md",
+      "computedHash": "f3fe0ec8a36bf09f2e4fc9d55f213160acfce2b6400976f5455d1a513f2b7f5b"
+    },
+    "multiplayer-game": {
+      "source": "rivet-dev/skills",
+      "sourceType": "github",
+      "skillPath": "multiplayer-game/SKILL.md",
+      "computedHash": "1efe99584b6b6e4f17bd594504371965305dc6cd84cbc15e6cf4cb9d4b9ae616"
+    },
+    "solana-dev": {
+      "source": "guibibeau/solana-dev-skill",
+      "sourceType": "github",
+      "skillPath": "skill/SKILL.md",
+      "computedHash": "142234d15ce0c97c7c85bad9b78ea28cc57a15fd37bdb4c29fe34cd9f669e816"
+    },
+    "spritekit": {
+      "source": "dpearson2699/swift-ios-skills",
+      "sourceType": "github",
+      "skillPath": "skills/spritekit/SKILL.md",
+      "computedHash": "439a1971698e7a129d5472c47c5d6a8929dfa222ebdcc75ecccdf49d0d2572a1"
+    }
+  }
+}
